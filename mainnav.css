@@ -1,0 +1,201 @@
+#mainnav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  padding: 12px 16px;
+  background: rgb(63 112 183);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(17, 24, 39, 0.10);
+  transition: background 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+
+#mainnav.scrolled {
+  background: rgb(63 112 183);
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+}
+
+#mainnav .mainnav__inner {
+  width: min(100% - 0px, 1100px);
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  transition: margin 200ms ease;
+}
+
+#mainnav.scrolled .mainnav__inner {
+  margin: 0 auto;
+
+}
+
+#mainnav .mainnav__title {
+  font: 700 0.95rem/1.2 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ffffff;
+  user-select: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 70vw;
+}
+
+#mainnav .mainnav__burger {
+  -webkit-tap-highlight-color: transparent;
+  appearance: none;
+  border: 1px solid rgba(17, 24, 39, 0.14);
+  background: rgba(255, 255, 255, 0.65);
+  border-radius: 999px;
+  padding: 10px 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 140ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+#mainnav .mainnav__burger:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+#mainnav .mainnav__burgerBars {
+  width: 26px;
+  height: 18px;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#mainnav .mainnav__bar {
+  height: 2px;
+  width: 100%;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.85);
+  transform-origin: center;
+  transition: transform 200ms ease, opacity 200ms ease, width 200ms ease;
+}
+
+#mainnav .mainnav__burger:hover .mainnav__bar:nth-child(1) {
+  width: 90%;
+  transform: translateX(2px);
+}
+
+#mainnav .mainnav__burger:hover .mainnav__bar:nth-child(2) {
+  width: 70%;
+  transform: translateX(6px);
+}
+
+#mainnav .mainnav__burger:hover .mainnav__bar:nth-child(3) {
+  width: 85%;
+  transform: translateX(3px);
+}
+
+#mainnav .mainnav__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.38);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease;
+}
+
+#mainnav[data-open="true"] .mainnav__overlay {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#mainnav .mainnav__drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: min(360px, 92vw);
+  background: rgb(63 113 184);
+  backdrop-filter: blur(10px);
+  border-left: 1px solid rgba(17, 24, 39, 0.10);
+  box-shadow: -18px 0 50px rgba(0, 0, 0, 0.18);
+  transform: translateX(102%);
+  transition: transform 260ms ease;
+  display: grid;
+grid-template-rows: auto 1fr auto;
+}
+
+#mainnav[data-open="true"] .mainnav__drawer {
+  transform: translateX(0);
+}
+
+#mainnav .mainnav__drawerHeader {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(17, 24, 39, 0.10);
+}
+
+#mainnav .mainnav__drawerTitle {
+  font: 800 1.05rem/1.2 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+
+#mainnav .mainnav__close {
+appearance: none;
+  border: 1px solid rgba(17, 24, 39, 0.14);
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 999px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+line-height: 1;
+  transition: transform 140ms ease, box-shadow 160ms ease;
+}
+
+#mainnav .mainnav__close:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.12);
+}
+
+#mainnav .mainnav__menu {
+  padding: 14px 16px 18px;
+  display: grid;
+  gap: 10px;
+}
+
+#mainnav .mainnav__link {
+  text-decoration: none;
+  color: #ffffff;
+  font: 650 1rem/1.2 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(17, 24, 39, 0.10);
+  background: rgba(17, 24, 39, 0.02);
+  transition: transform 150ms ease, background 150ms ease;
+}
+
+#mainnav .mainnav__link:hover {
+  transform: translateX(-2px);
+  background: rgba(99, 102, 241, 0.08);
+}
+
+#mainnav .mainnav__drawerFooter {
+  padding: 14px 16px 18px;
+  border-top: 1px solid rgba(17, 24, 39, 0.10);
+  color: rgba(107, 114, 128, 0.95);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #mainnav,
+  #mainnav * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

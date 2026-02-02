@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header, footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  background: #666;
+}
+
+.menu {
+  width: 200px;
+  color: white;
+  text-align: left;
+  padding: 20px;
+  text-decoration: underline;
+
+}
+
+main {
+  background: white;
+  padding: 20px;
+  width: 100%;   
+}

@@ -1,0 +1,176 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Article long + MainNav</title>
+
+  <link rel="stylesheet" href="mainnav.css" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script defer src="mainnav.js"></script>
+</head>
+<body>
+ <header id="mainnav" aria-label="Navigation principale">
+    <div class="mainnav__inner">
+      <div class="mainnav__title" aria-label="Identité">
+        LOUBERT / Milan / 82504554
+      </div>
+
+      <div class="social" style="margin-left: auto;">
+        <img src="facebook.svg" width="20px" style="margin-right: 5px;">
+        <img src="instagram.svg" width="20px" style="margin-right: 5px;">
+        <img src="pinterest.svg" width="20px" style="margin-right: 5px;">
+        <img src="x.svg" width="20px" style="margin-right: 10px;">
+      </div>
+      
+      <button
+        class="mainnav__burger"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-controls="mainnav-drawer"
+        aria-expanded="false"
+      >
+        <span class="mainnav__burgerBars" aria-hidden="true">
+          <span class="mainnav__bar"></span>
+          <span class="mainnav__bar"></span>
+          <span class="mainnav__bar"></span>
+        </span>
+      </button>
+    </div>
+
+    <div class="mainnav__overlay" data-mainnav-close tabindex="-1" hidden></div>
+
+    <aside
+      id="mainnav-drawer"
+      class="mainnav__drawer"
+      aria-label="Menu"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="mainnav__drawerHeader">
+        <div class="mainnav__drawerTitle">Menu</div>
+        <button class="mainnav__close" type="button" aria-label="Fermer le menu" data-mainnav-close>
+          ✕
+        </button>
+      </div>
+
+      <nav class="mainnav__menu" aria-label="Liens">
+        <a class="mainnav__link" href="exercice1.html" target="_blank">Exercice 1</a>
+        <a class="mainnav__link" href="exercice1.pdf" target="_blank">Exercice 1 - Note d'intention</a>
+        <a class="mainnav__link" href="exercice2/index.html" target="_blank">Exercice 2</a>
+        <a class="mainnav__link" href="exercice2.pdf" target="_blank">Exercice 2 - Note d'intention</a>
+        <a class="mainnav__link" href="exercice3/index.html" target="_blank">Exercice 3</a>
+        <a class="mainnav__link" href="exercice3.pdf" target="_blank">Exercice 3 - Note d'intention</a>
+      </nav>
+
+      <div class="mainnav__drawerFooter">
+        <small>Navigation demo</small>
+      </div>
+    </aside>
+  </header>
+
+  <main class="page" id="top">
+    <article class="article" aria-label="Article principal">
+      <header class="article__header" id="intro">
+        <h1 class="article__title">Projet design graphique Bachelor</h1>
+        <p class="article__chapo">
+          Voici l'étendue des projets réalisés durant mes années de bachelor.
+        </p>
+      </header>
+
+      <figure class="article__hero">
+        <img
+          src="images/portoflio.png"
+          alt="Image de couverture"
+          loading="lazy"
+        />
+      </figure>
+
+      <section class="article__body" aria-label="Texte long">
+        <h2>Efficience</h2>
+        <p>
+          Création de l’identité graphique de Efficiency, un espace montrant une médiathèque universitaire. Le projet comprend le logo, la charte visuelle et son déploiement sur les réseaux sociaux.
+        </p>
+
+        <h2>Prisons</h2>
+        <p>Réalisation d’une campagne d’affichage engagée autour des droits humains en milieu carcéral. Le projet repose sur des visuels forts, en noir et blanc, associés à une typographie impactante et un message direct pour l'Observatoire international des prisons.</p>
+
+        <figure class="article__wide">
+          <img src="images/prisons.png" alt="Illustration" loading="lazy" />
+          <figcaption>Observatoire international des prisons</figcaption>
+        </figure>
+
+        <h2>Halle des sports</h2>
+        <p>
+          Conception d’un système de signalétique pour un complexe sportif. Le projet repose sur des pictogrammes clairs, une typographie lisible et des codes couleur intuitifs afin de faciliter l’orientation des usagers.
+        </p>
+
+        <h2>Nahata</h2>
+        <p>
+          Création de l’identité visuelle de Nahata, une marque orientée vers le bien-être et les pratiques douces. Le projet inclut affiches et cartes de visite, avec une palette de couleurs naturelles et une iconographie organique.
+        </p>
+
+        <figure class="article__wide">
+          <img src="images/carbone culture.png" alt="Illustration" loading="lazy" />
+          <figcaption>Carbone culture</figcaption>
+        </figure>
+
+        <h2>Carbone Culture</h2>
+        <p>
+          Conception du logo Carbone Culture, pensé comme un symbole simple, fort et mémorisable. Le monogramme joue sur la répétition du “C” et une feuille discrète pour évoquer la transition écologique pour une agence d'experts en bilan carbone.
+        </p>
+
+        <h2 id="galerie">Projets</h2>
+
+        <div class="article__gallery" aria-label="Galerie d'images">
+          <figure class="article__card">
+            <img src="images/cubdo.png" alt="Image 1" loading="lazy" />
+            <figcaption>Cubdo</figcaption>
+          </figure>
+          <figure class="article__card">
+            <img src="images/efficience.png" alt="Image 2" loading="lazy" />
+            <figcaption>Efficience</figcaption>
+          </figure>
+          <figure class="article__card">
+            <img src="images/signalétique.png" alt="Image 3" loading="lazy" />
+            <figcaption>Halle des sports</figcaption>
+          </figure>
+          <figure class="article__card">
+            <img src="images/nahata.png" alt="Image 4" loading="lazy" />
+            <figcaption>Nahata</figcaption>
+          </figure>
+        </div>
+
+        <p>
+          Déclinaison de l’identité Efficiency sur des supports physiques : sacs, cartes et éléments de communication. Le travail met en valeur des matériaux simples et naturels, en cohérence avec les valeurs de bien-être et de durabilité. Une attention particulière est portée aux détails et à la lisibilité.
+        </p>
+
+        <h2>Capharnaüm</h2>
+        <p>
+          Création d’une affiche pour un événement culturel, pensée pour l’affichage urbain. Ce spectacle se joue dans un théâtre et a pour but de montrer le désordre théatral.
+        </p>
+
+        <figure class="article__wide">
+          <img src="images/capharnaum.png" alt="Illustration large" loading="lazy" />
+          <figcaption>Capharnaüm</figcaption>
+        </figure>
+
+        <h2 id="conclusion">Noon project</h2>
+        <p>
+          Création d'un mini court-métrage sur After Effect montrant la promotion d'une boisson (noon) contre la gueule de bois.
+        </p>
+
+        <video controls width="100%">
+          <source src="composition.mp4" type="video/mp4" />
+        </video>
+      </section>
+
+      <footer class="article__footer">
+        <a class="article__backTop" href="#top">Retour en haut</a>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
